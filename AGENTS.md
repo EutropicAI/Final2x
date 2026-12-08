@@ -8,7 +8,7 @@ Final2x is an Electron + Vue 3 desktop app (image upscaler) with a Python core:
 
 - `src/main` — Electron main process (IPC handlers, core process management, e.g. `getCorePath.ts`, `runCommand.ts`).
 - `src/preload` — preload bridge.
-- `src/renderer/src` — Vue 3 + Naive UI frontend; UI copy lives in `src/renderer/src/locales/*.ts` (`en`, `zh`, `ja`, `fr`, `tr`) — keep locale keys in sync across all five when adding strings.
+- `src/renderer/src` — Vue 3 + Naive UI frontend; UI copy lives in `src/renderer/src/locales/*.ts` (`en`, `zh`, `ja`, `fr`, `tr`, `ar`) — keep locale keys in sync across all six when adding strings.
 - `src/shared` — types and constants shared between main and renderer.
 - `core/` — the Python package `Final2x_core` (upscaling pipeline; entry point `Final2x-core`, main modules `SRclass.py`, `SRqueue.py`, `config.py`), managed with `uv` (`core/pyproject.toml`).
 - `resources/Final2x-core` — where the packaged Python core lands for local runs.
