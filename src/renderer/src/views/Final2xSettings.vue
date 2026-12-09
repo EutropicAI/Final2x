@@ -107,7 +107,9 @@ function getPath(): void {
               {{ t('Final2xSettings.text21') }}
             </n-button>
           </template>
-          {{ t('Final2xSettings.text22') }}
+          <div dir="auto">
+            {{ t('Final2xSettings.text22') }}
+          </div>
         </n-popover>
 
         <n-select

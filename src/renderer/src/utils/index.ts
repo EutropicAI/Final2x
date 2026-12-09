@@ -3,7 +3,7 @@ import { LANG_LIST } from '../plugins/i18n'
 class Utils {
   /**
    * @description 返回语言，和语言数量
-   * @param id language id: 0-> en, 1-> zh, 2-> ja, 3-> fr, 4-> tr
+   * @param id language id: 0-> en, 1-> zh, 2-> ja, 3-> fr, 4-> tr, 5-> ar
    */
   static getLanguage(id: number): { lang: string, numLang: number } {
     const langs = LANG_LIST

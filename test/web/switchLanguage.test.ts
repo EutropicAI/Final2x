@@ -19,7 +19,8 @@ describe('switchLanguage', () => {
     expect(langsNum.value).toBe(0) // 初始语言是 'en', 所以切换一次后应该是 'zh', 切换两次后应该是 'ja', 切换三次后应该是 'en'
     const numLang = getLanguage(0).numLang
     expect(getLanguage(4).lang).toBe('tr')
-    expect(numLang).toBe(5)
+    expect(getLanguage(5).lang).toBe('ar')
+    expect(numLang).toBe(6)
     for (let i = 0; i < 30; i++) {
       expect(langsNum.value).toBe(i % numLang)
       switchLanguage()
